@@ -1,5 +1,5 @@
 <template>
-  <section class="w-full bg-sblack flex justify-center">
+  <section id="contact" class="w-full bg-sblack flex justify-center">
     <div class="w-[min(100%-4.8rem,118rem)] py-[10rem] grid grid-cols-[.9fr_1.1fr] max-lg:grid-cols-1 gap-[8rem] items-center">
       <div class="flex flex-col">
         <span class="flex items-center gap-[1.2rem] text-sgold font-bold text-[1.2rem] font-[DM_Sans] tracking-[.19em] before:content-[''] before:w-[2.5rem] before:h-[.2rem] before:bg-sgold">ENTRE EM CONTATO</span>

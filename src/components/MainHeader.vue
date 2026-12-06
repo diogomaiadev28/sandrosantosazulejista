@@ -1,5 +1,5 @@
 <template>
-  <header class="w-full bg-sblack flex justify-center border-b-[.1rem] border-[rgba(255,255,255,.12)]">
+  <header class="z-100 fixed w-full bg-sblack flex justify-center border-b-[.1rem] border-[rgba(255,255,255,.12)]">
     <div class="w-[min(100%-4rem,118rem)] min-h-[8.2rem] flex justify-between items-center">
       <a href="#start">
         <figure>
