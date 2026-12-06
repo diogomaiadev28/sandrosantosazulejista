@@ -1,6 +1,6 @@
 <template>
   <section class="w-full bg-sgold flex justify-center">
-    <div class="w-[min(100%-4.8rem,118rem)] py-[6rem] flex justify-between items-center gap-[3.5rem]">
+    <div class="w-[min(100%-4.8rem,118rem)] py-[6rem] flex max-md:flex-col justify-between items-center max-md:items-start gap-[1.5rem] max-md:gap-[3.5rem]">
       <div>
         <h2 class="text-[clamp(2.9rem,3.5vw,4.3rem)] tracking-[-.055em] leading-[1.15] text-sblack font-[Manrope] font-bold mb-[.8rem]">Vamos conversar sobre sua obra?</h2>
         <p class="text-[1.5rem] text-sblack font-[DM_Sans]">Conte o que você precisa e peça um orçamento pelo WhatsApp.</p>

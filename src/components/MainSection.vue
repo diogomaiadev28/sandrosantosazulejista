@@ -1,6 +1,6 @@
 <template>
   <main class="w-full bg-sblack flex justify-center">
-    <div class="w-[min(100%-4rem,118rem)] min-h-[8.2rem] flex justify-between items-center py-[7rem_8rem]">
+    <div class="w-[min(100%-4rem,118rem)] min-h-[8.2rem] flex justify-between items-center py-[7rem_8rem] gap-[5.8rem] max-md:flex-col">
       <div class="flex flex-col max-w-[53rem]">
         <span class="flex items-center gap-[1.2rem] text-sgold font-bold text-[1.2rem] font-[DM_Sans] tracking-[.19em] before:content-[''] before:w-[2.5rem] before:h-[.2rem] before:bg-sgold">AZULEJISTA PROFISSIONAL</span>
         <h1 class="w-full m-[2.2rem_0] text-[clamp(4.3rem,5.4vw,7.3rem)] leading-[1.07] tracking-[-.065em] font-black font-[Manrope] text-white">Acabamento impecável, <span class="text-sgold">peça por peça.</span></h1>

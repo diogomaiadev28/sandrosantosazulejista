@@ -1,11 +1,11 @@
 <template>
   <section id="keyadvantages" class="w-full bg-white flex justify-center">
-    <div class="w-[min(100%-4.8rem,118rem)] py-[10rem] grid grid-cols-[.9fr_1.1fr] gap-[8rem] items-center">
+    <div class="w-[min(100%-4.8rem,118rem)] py-[10rem] grid grid-cols-[.9fr_1.1fr] max-md:grid-cols-1 gap-[8rem] max-md:gap-[4rem] items-center">
       <div>
         <span class="flex items-center gap-[1.2rem] text-sgold font-bold text-[1.2rem] font-[DM_Sans] tracking-[.19em] before:content-[''] before:w-[2.5rem] before:h-[.2rem] before:bg-sgold">MEU COMPROMISSO</span>
         <h2 class="text-[clamp(3.1rem,4vw,4.8rem)] tracking-[-.055em] leading-[1.15] text-sblack font-[Manrope] font-bold mt-[1.6rem]">Uma obra bem-feita se nota nos detalhes.</h2>
       </div>
-      <div class="grid grid-cols-2 gap-[2.8rem_3.4rem]">
+      <div class="grid grid-cols-2 max-sm:grid-cols-1 gap-[2.8rem_3.4rem]">
         <div class="border-t-[.1rem] border-sline pt-[1.8rem]">
           <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="ruler" aria-hidden="true" class="lucide lucide-ruler text-sgold mb-[1.3rem]"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"></path><path d="m14.5 12.5 2-2"></path><path d="m11.5 9.5 2-2"></path><path d="m8.5 6.5 2-2"></path><path d="m17.5 15.5 2-2"></path></svg>
           <h3 class="text-[1.6rem] mb-[.7rem] font-bold font-[Manrope]">Acabamento cuidadoso</h3>

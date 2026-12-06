@@ -5,7 +5,7 @@
         <span class="flex items-center gap-[1.2rem] text-sgold font-bold text-[1.2rem] font-[DM_Sans] tracking-[.19em] before:content-[''] before:w-[2.5rem] before:h-[.2rem] before:bg-sgold">INSPIRAÇÃO E ACABAMENTO</span>
         <h2 class="text-[clamp(3.1rem,4vw,4.8rem)] tracking-[-.055em] leading-[1.15] text-sblack font-[Manrope] font-bold mt-[1.5rem]">Trabalhos realizados</h2>
       </div>
-      <div class="grid grid-cols-3 gap-[1.5rem]">
+      <div class="grid grid-cols-3 max-md:grid-cols-2 max-sm:grid-cols-1 gap-[1.5rem]">
         <figure class="relative overflow-hidden bg-[#ddd] h-[32rem]">
           <img class="w-full h-full object-cover block max-w-full" src="/src/img/Untitled1.jpg" alt="Uma piscina vazia">
           <figcaption class="absolute bottom-0 left-0 right-0 p-[3.8rem_2rem_1.7rem] text-white text-[1.3rem] font-bold bg-[linear-gradient(transparent,rgba(0,0,0,.62))]">Piscinas e áreas externas</figcaption>

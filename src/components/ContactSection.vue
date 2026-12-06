@@ -1,6 +1,6 @@
 <template>
   <section class="w-full bg-sblack flex justify-center">
-    <div class="w-[min(100%-4.8rem,118rem)] py-[10rem] grid grid-cols-[.9fr_1.1fr] gap-[8rem] items-center">
+    <div class="w-[min(100%-4.8rem,118rem)] py-[10rem] grid grid-cols-[.9fr_1.1fr] max-lg:grid-cols-1 gap-[8rem] items-center">
       <div class="flex flex-col">
         <span class="flex items-center gap-[1.2rem] text-sgold font-bold text-[1.2rem] font-[DM_Sans] tracking-[.19em] before:content-[''] before:w-[2.5rem] before:h-[.2rem] before:bg-sgold">ENTRE EM CONTATO</span>
         <h2 class="w-full my-[1.6rem] text-[clamp(3.1rem,4vw,4rem)] leading-[1.15] tracking-[-.055em] font-black font-[Manrope] text-white">Fale comigo</h2>
@@ -11,22 +11,22 @@
         </a>
       </div>
       <div>
-        <div class="grid grid-cols-2 gap-[2.8rem_3.4rem]">
+        <div class="grid grid-cols-2 max-sm:grid-cols-1 gap-[2.8rem_3.4rem]">
           <div class="border-t-[.1rem] border-smuted pt-[1.8rem]">
-            <h3 class="text-[1.1rem] mb-[.9rem] font-bold font-[DM_Sans] tracking-[.13em] text-sgold">WHATSAPP / TELEFONE</h3>
-            <p class="text-white text-[1.5rem] leading-[1.55]">(11)99507-6579</p>
+            <p class="text-[1.1rem] mb-[.9rem] font-bold font-[DM_Sans] tracking-[.13em] text-sgold">WHATSAPP / TELEFONE</p>
+            <p class="text-white text-[1.4rem] leading-[1.55]">(11) 99507-6579</p>
           </div>
           <div class="border-t-[.1rem] border-smuted pt-[1.8rem]">
-            <h3 class="text-[1.1rem] mb-[.9rem] font-bold font-[DM_Sans] tracking-[.13em] text-sgold"> E-MAIL</h3>
-            <p class="text-white text-[1.5rem] leading-[1.55]">sandro.ts.santana@gmail.com</p>
+            <p class="text-[1.1rem] mb-[.9rem] font-bold font-[DM_Sans] tracking-[.13em] text-sgold"> E-MAIL</p>
+            <p class="text-white text-[1.4rem] leading-[1.55]">sandro.ts.santana@gmail.com</p>
           </div>
           <div class="border-t-[.1rem] border-smuted pt-[1.8rem]">
-            <h3 class="text-[1.1rem] mb-[.9rem] font-bold font-[DM_Sans] tracking-[.13em] text-sgold">ATENDIMENTO</h3>
-            <p class="text-white text-[1.5rem] leading-[1.55]">São Paulo</p>
+            <p class="text-[1.1rem] mb-[.9rem] font-bold font-[DM_Sans] tracking-[.13em] text-sgold">ATENDIMENTO</p>
+            <p class="text-white text-[1.4rem] leading-[1.55]">São Paulo</p>
           </div>
           <div class="border-t-[.1rem] border-smuted pt-[1.8rem]">
-            <h3 class="text-[1.1rem] mb-[.9rem] font-bold font-[DM_Sans] tracking-[.13em] text-sgold">HORÁRIO</h3>
-            <p class="text-white text-[1.5rem] leading-[1.55]">Segunda a sábado, das 7h às 18h</p>
+            <p class="text-[1.1rem] mb-[.9rem] font-bold font-[DM_Sans] tracking-[.13em] text-sgold">HORÁRIO</p>
+            <p class="text-white text-[1.4rem] leading-[1.55]">Segunda a sábado, das 7h às 18h</p>
           </div>
         </div>
       </div>
